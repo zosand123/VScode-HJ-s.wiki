@@ -1,5 +1,5 @@
 Welcome to the VScode-HJ-s wiki!
-'''
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -70,4 +70,4 @@ $("select[name='food1']").mouseleave(function(){
 </script>
 </body>
 </html>
-'''
+```
